@@ -1,9 +1,10 @@
+
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Stella Florencia Doulim  
+NIU : 542739
+Sesi : -  
+Secret String : 5e47db49e27ac8d886e802765e0778874722a0b19fa899ff2e687d7fcf1fd42220261211104106
 
 ## Checklist Responsi
 
